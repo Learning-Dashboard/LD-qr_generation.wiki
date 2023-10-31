@@ -12,7 +12,7 @@ In the Quality Requirements Generation wiki you can find different kinds of docu
   <th><img src="https://github.com/q-rapids/q-rapids/wiki/images/users/team_user_icon.png" width="50"><br>End Users</th>
   <td>    
    <ul>
-    <li><a href="https://github.com/q-rapids/qrapids-dashboard/wiki/Quality-Requirements-Generation">Quality Requirements Generation User Guide</a></li>
+    <li><a href="https://github.com/Learning-Dashboard/LD-learning-dashboard/wiki/Quality-Requirements-Generation">Quality Requirements Generation User Guide</a></li>
    </ul>
   </td>
 </tr>
@@ -29,7 +29,7 @@ In the Quality Requirements Generation wiki you can find different kinds of docu
     <th><img src="https://github.com/q-rapids/q-rapids/wiki/images/users/quality_modellers_icon.png" width="50"><br>Quality Modeller</th>
     <td>
       <ul>
-        <li><a href="https://github.com/q-rapids/qrapids-dashboard/wiki/How-to-manage-Quality-Requirements-Patterns">How to configure the QR patterns catalogue</a></li>
+        <li><a href="https://github.com/Learning-Dashboard/LD-learning-dashboard/wiki/How-to-manage-Quality-Requirements-Patterns">How to configure the QR patterns catalogue</a></li>
      </ul>
     </td>
 </tr>
