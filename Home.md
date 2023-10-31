@@ -1,4 +1,4 @@
-# <img src="images/qrapids.png" width="30"> Learning Dashboard Quality Requirements Generation
+Learning Dashboard Quality Requirements Generation
 
 In the Quality Requirements Generation wiki you can find different kinds of documentation according to your role.
 
