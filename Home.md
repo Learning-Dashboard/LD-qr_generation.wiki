@@ -2,7 +2,7 @@
 
 In the Quality Requirements Generation wiki you can find different kinds of documentation according to your role.
 
-<table style="width:100%" border="0">
+<table style="width:100%; margin-left:auto; margin-right:auto" border="0">
 <tr>
   <th>Role</th>
   <th>Documentation</th>
